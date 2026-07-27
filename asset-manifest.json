@@ -1,20 +1,20 @@
 {
   "files": {
     "main.css": "/GCA-website/static/css/main.268ccce9.chunk.css",
-    "main.js": "/GCA-website/static/js/main.18fad57b.chunk.js",
-    "main.js.map": "/GCA-website/static/js/main.18fad57b.chunk.js.map",
+    "main.js": "/GCA-website/static/js/main.f54082dc.chunk.js",
+    "main.js.map": "/GCA-website/static/js/main.f54082dc.chunk.js.map",
     "runtime-main.js": "/GCA-website/static/js/runtime-main.1be2c82d.js",
     "runtime-main.js.map": "/GCA-website/static/js/runtime-main.1be2c82d.js.map",
-    "static/js/2.f44ca4cf.chunk.js": "/GCA-website/static/js/2.f44ca4cf.chunk.js",
-    "static/js/2.f44ca4cf.chunk.js.map": "/GCA-website/static/js/2.f44ca4cf.chunk.js.map",
+    "static/js/2.1b40c14d.chunk.js": "/GCA-website/static/js/2.1b40c14d.chunk.js",
+    "static/js/2.1b40c14d.chunk.js.map": "/GCA-website/static/js/2.1b40c14d.chunk.js.map",
     "index.html": "/GCA-website/index.html",
     "static/css/main.268ccce9.chunk.css.map": "/GCA-website/static/css/main.268ccce9.chunk.css.map",
-    "static/js/2.f44ca4cf.chunk.js.LICENSE.txt": "/GCA-website/static/js/2.f44ca4cf.chunk.js.LICENSE.txt"
+    "static/js/2.1b40c14d.chunk.js.LICENSE.txt": "/GCA-website/static/js/2.1b40c14d.chunk.js.LICENSE.txt"
   },
   "entrypoints": [
     "static/js/runtime-main.1be2c82d.js",
-    "static/js/2.f44ca4cf.chunk.js",
+    "static/js/2.1b40c14d.chunk.js",
     "static/css/main.268ccce9.chunk.css",
-    "static/js/main.18fad57b.chunk.js"
+    "static/js/main.f54082dc.chunk.js"
   ]
 }
